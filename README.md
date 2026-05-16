@@ -110,7 +110,7 @@ SauceDemo-ManualTesting/
 
 **Deepak S** — QA Engineer (Automation & Manual Testing)  
 📍 Chennai, India  
-🔗 [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) | [GitHub](https://github.com/YOUR_USERNAME)
+🔗 [LinkedIn](https://www.linkedin.com/in/deepaksekar7/) | [GitHub](https://github.com/deepaksekarqa)
 
 ---
 
